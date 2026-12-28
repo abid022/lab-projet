@@ -1,1 +1,1 @@
-# Lab projet 
+# Lab projet (Inventory Management System)
